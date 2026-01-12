@@ -1,0 +1,13 @@
+📁 Problem-solving
+⏱️  Generated in 3 ms
+──────────────────────────────────────────────────
+├── 🟨 problem1_reverseString.js
+├── 🟨 problem2_countVowels.js
+├── 🟨 problem3_palindrome.js
+├── 🟨 problem4_maxNumber.js
+├── 🟨 problem5_removeDuplications.js
+├── 🟨 problem6_arraySum.js
+├── 🟨 problem7_evenNumbers.js
+├── 🟨 problem8_capitalizeWords.js
+├── 🟨 problem9_factorial.js
+└── 🟨 problem10_pingPong.js
